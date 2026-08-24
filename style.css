@@ -1,0 +1,33 @@
+.h{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+    width: 300px;   
+    padding-left: 8px;
+}
+.v1{
+    background-color: black;
+}
+.v2{
+    background-color: yellow;
+}
+.v3{
+    background-color: pink;
+}
+.v4{
+    background-color: red;
+}
+.v5{
+    background-color: blue;
+}
+.v6{
+    background-color: white;
+}
+.v7{
+    background-color: orange;
+}
+.v8{
+    background-color: green;
+}
+.v9{
+    background-color: tomato;
+}
